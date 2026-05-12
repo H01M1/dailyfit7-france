@@ -1,0 +1,15 @@
+<svg width="200" height="320" viewBox="0 0 100 160" xmlns="http://www.w3.org/2000/svg">
+<title>Gold rank medal</title>
+<g transform="translate(50,10)">
+<polygon points="0,2 4,7 0,12 -4,7" fill="#FFD93D" stroke="#5C4400" stroke-width="1"/>
+<rect x="-1.5" y="11" width="3" height="11" fill="#5C4400"/>
+<path d="M-30,22 L30,22 L30,115 L0,140 L-30,115 Z" fill="#D4A017" stroke="#5C4400" stroke-width="1.5"/>
+<rect x="-30" y="22" width="60" height="3" fill="#FFD93D"/>
+<rect x="-30" y="28" width="60" height="2" fill="#FFD93D" opacity=".55"/>
+<rect x="-22" y="34" width="44" height="42" fill="#3D2D00" rx="2"/>
+<text x="0" y="65" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#ffffff">III</text>
+<polyline points="-26,86 0,94 26,86" fill="none" stroke="#FFD93D" stroke-width="2.5"/>
+<polyline points="-20,100 0,108 20,100" fill="none" stroke="#FFD93D" stroke-width="2.5"/>
+<polyline points="-12,118 0,128 12,118" fill="none" stroke="#FFD93D" stroke-width="2.5"/>
+</g>
+</svg>

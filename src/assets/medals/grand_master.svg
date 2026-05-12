@@ -1,0 +1,17 @@
+<svg width="200" height="320" viewBox="0 0 100 160" xmlns="http://www.w3.org/2000/svg">
+<title>Grandmaster rank medal</title>
+<g transform="translate(50,10)">
+<path d="M-11,20 L11,20 L11,13 L7,8 L3,13 L0,2 L-3,13 L-7,8 L-11,13 Z" fill="#FF6B8A" stroke="#4D000F" stroke-width="1"/>
+<circle cx="-7" cy="6" r="1.5" fill="#FF6B8A" stroke="#4D000F" stroke-width="0.5"/>
+<circle cx="7" cy="6" r="1.5" fill="#FF6B8A" stroke="#4D000F" stroke-width="0.5"/>
+<path d="M-30,22 L30,22 L30,115 L0,140 L-30,115 Z" fill="#C71F37" stroke="#4D000F" stroke-width="1.5"/>
+<rect x="-30" y="22" width="60" height="3" fill="#FF6B8A"/>
+<rect x="-30" y="28" width="60" height="2" fill="#FF6B8A" opacity=".55"/>
+<rect x="-22" y="34" width="44" height="42" fill="#330008" rx="2"/>
+<circle cx="0" cy="55" r="12.5" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+<polygon points="0,46.5 1.94,52.3 8.08,52.4 3.14,56 5,61.9 0,58.3 -5,61.9 -3.14,56 -8.08,52.4 -1.94,52.3" fill="#ffffff"/>
+<polyline points="-26,86 0,94 26,86" fill="none" stroke="#FF6B8A" stroke-width="2.5"/>
+<polyline points="-20,100 0,108 20,100" fill="none" stroke="#FF6B8A" stroke-width="2.5"/>
+<polyline points="-12,118 0,128 12,118" fill="none" stroke="#FF6B8A" stroke-width="2.5"/>
+</g>
+</svg>

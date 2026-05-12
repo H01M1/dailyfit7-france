@@ -1,0 +1,16 @@
+<svg width="200" height="320" viewBox="0 0 100 160" xmlns="http://www.w3.org/2000/svg">
+<title>Emerald rank medal</title>
+<g transform="translate(50,10)">
+<polygon points="-7,3 -3,7 -7,11 -11,7" fill="#52E08A" stroke="#073B23" stroke-width="1"/>
+<polygon points="7,3 11,7 7,11 3,7" fill="#52E08A" stroke="#073B23" stroke-width="1"/>
+<rect x="-1.5" y="11" width="3" height="11" fill="#073B23"/>
+<path d="M-30,22 L30,22 L30,115 L0,140 L-30,115 Z" fill="#1E9858" stroke="#073B23" stroke-width="1.5"/>
+<rect x="-30" y="22" width="60" height="3" fill="#52E08A"/>
+<rect x="-30" y="28" width="60" height="2" fill="#52E08A" opacity=".55"/>
+<rect x="-22" y="34" width="44" height="42" fill="#042817" rx="2"/>
+<text x="0" y="65" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#ffffff">V</text>
+<polyline points="-26,86 0,94 26,86" fill="none" stroke="#52E08A" stroke-width="2.5"/>
+<polyline points="-20,100 0,108 20,100" fill="none" stroke="#52E08A" stroke-width="2.5"/>
+<polyline points="-12,118 0,128 12,118" fill="none" stroke="#52E08A" stroke-width="2.5"/>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="200" height="320" viewBox="0 0 100 160" xmlns="http://www.w3.org/2000/svg">
+<title>Legend rank medal</title>
+<g transform="translate(50,10)">
+<path d="M-14,20 L14,20 L14,14 L10,7 L6,14 L3,4 L0,-3 L-3,4 L-6,14 L-10,7 L-14,14 Z" fill="#FFD93D" stroke="#3D1F00" stroke-width="1"/>
+<circle cx="-10" cy="5" r="2" fill="#FFD93D" stroke="#3D1F00" stroke-width="0.5"/>
+<circle cx="0" cy="-3" r="2.5" fill="#FFD93D" stroke="#3D1F00" stroke-width="0.5"/>
+<circle cx="10" cy="5" r="2" fill="#FFD93D" stroke="#3D1F00" stroke-width="0.5"/>
+<polygon points="-38,32 -36.94,34.94 -34,36 -36.94,37.06 -38,40 -39.06,37.06 -42,36 -39.06,34.94" fill="#FFD93D"/>
+<polygon points="38,32 39.06,34.94 42,36 39.06,37.06 38,40 36.94,37.06 34,36 36.94,34.94" fill="#FFD93D"/>
+<path d="M-30,22 L30,22 L30,115 L0,140 L-30,115 Z" fill="#FF7B00" stroke="#3D1F00" stroke-width="1.5"/>
+<rect x="-30" y="22" width="60" height="3" fill="#FFD93D"/>
+<rect x="-30" y="28" width="60" height="2" fill="#FFD93D" opacity=".55"/>
+<rect x="-22" y="34" width="44" height="42" fill="#2A1500" rx="2"/>
+<polygon points="0,43 2.5,50.7 10.4,49 5,55 10.4,61 2.5,59.3 0,67 -2.5,59.3 -10.4,61 -5,55 -10.4,49 -2.5,50.7" fill="#ffffff"/>
+<polyline points="-26,86 0,94 26,86" fill="none" stroke="#FFD93D" stroke-width="2.5"/>
+<polyline points="-20,100 0,108 20,100" fill="none" stroke="#FFD93D" stroke-width="2.5"/>
+<polyline points="-12,118 0,128 12,118" fill="none" stroke="#FFD93D" stroke-width="2.5"/>
+</g>
+</svg>

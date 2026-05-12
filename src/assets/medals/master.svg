@@ -1,0 +1,14 @@
+<svg width="200" height="320" viewBox="0 0 100 160" xmlns="http://www.w3.org/2000/svg">
+<title>Master rank medal</title>
+<g transform="translate(50,10)">
+<path d="M-10,20 L10,20 L10,13 L6,8 L2,13 L0,3 L-2,13 L-6,8 L-10,13 Z" fill="#B98AFF" stroke="#2E0048" stroke-width="1"/>
+<path d="M-30,22 L30,22 L30,115 L0,140 L-30,115 Z" fill="#7B2CBF" stroke="#2E0048" stroke-width="1.5"/>
+<rect x="-30" y="22" width="60" height="3" fill="#B98AFF"/>
+<rect x="-30" y="28" width="60" height="2" fill="#B98AFF" opacity=".55"/>
+<rect x="-22" y="34" width="44" height="42" fill="#1F0030" rx="2"/>
+<polygon points="0,43 2.7,51.3 11.4,51.3 4.4,56.4 7.1,64.7 0,59.6 -7.1,64.7 -4.4,56.4 -11.4,51.3 -2.7,51.3" fill="#ffffff"/>
+<polyline points="-26,86 0,94 26,86" fill="none" stroke="#B98AFF" stroke-width="2.5"/>
+<polyline points="-20,100 0,108 20,100" fill="none" stroke="#B98AFF" stroke-width="2.5"/>
+<polyline points="-12,118 0,128 12,118" fill="none" stroke="#B98AFF" stroke-width="2.5"/>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg width="200" height="320" viewBox="0 0 100 160" xmlns="http://www.w3.org/2000/svg">
+<title>Champion rank medal</title>
+<g transform="translate(50,10)">
+<path d="M-12,20 L12,20 L12,14 L8,7 L4,14 L0,5 L-4,14 L-8,7 L-12,14 Z" fill="#FF66B2" stroke="#4D0036" stroke-width="1"/>
+<circle cx="-8" cy="5" r="2" fill="#FF66B2" stroke="#4D0036" stroke-width="0.5"/>
+<circle cx="0" cy="3" r="2.5" fill="#FF66B2" stroke="#4D0036" stroke-width="0.5"/>
+<circle cx="8" cy="5" r="2" fill="#FF66B2" stroke="#4D0036" stroke-width="0.5"/>
+<path d="M-30,22 L30,22 L30,115 L0,140 L-30,115 Z" fill="#C71585" stroke="#4D0036" stroke-width="1.5"/>
+<rect x="-30" y="22" width="60" height="3" fill="#FF66B2"/>
+<rect x="-30" y="28" width="60" height="2" fill="#FF66B2" opacity=".55"/>
+<rect x="-22" y="34" width="44" height="42" fill="#33002A" rx="2"/>
+<polygon points="0,43 2.8,52.2 12,55 2.8,57.8 0,67 -2.8,57.8 -12,55 -2.8,52.2" fill="#ffffff"/>
+<polyline points="-26,86 0,94 26,86" fill="none" stroke="#FF66B2" stroke-width="2.5"/>
+<polyline points="-20,100 0,108 20,100" fill="none" stroke="#FF66B2" stroke-width="2.5"/>
+<polyline points="-12,118 0,128 12,118" fill="none" stroke="#FF66B2" stroke-width="2.5"/>
+</g>
+</svg>
